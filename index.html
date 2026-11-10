@@ -894,7 +894,7 @@
 
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(5, 1fr);
             border-top: 2px solid rgba(255, 255, 255, 0.12);
         }
 
@@ -948,14 +948,15 @@
             opacity: 0.75;
             display: flex;
             align-items: center;
-            gap: 0.5rem;
+            gap: 0.65rem;
             transition: opacity 0.2s, translate 0.35s var(--ease-out);
         }
 
-        .skill-list li::before {
-            content: '→';
-            color: var(--accent);
-            font-size: 0.7rem;
+        /* logo da tecnologia ao lado do nome */
+        .skill-list .ico {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
         }
 
         .skill-col:hover .skill-list li {
@@ -1568,6 +1569,18 @@
 
         /* ── RESPONSIVIDADE ── */
         @media (max-width: 1100px) {
+            .skills-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .skill-col {
+                border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+            }
+
+            .skill-col:nth-child(3n) {
+                border-right: none;
+            }
+
             .project-row {
                 grid-template-columns: 120px 1fr minmax(240px, 36%);
             }
@@ -1681,7 +1694,12 @@
                 border-bottom: 2px solid rgba(255, 255, 255, 0.12);
             }
 
-            .skill-col:nth-child(2n) {
+            .skill-col:nth-child(3n) {
+                border-right: 2px solid rgba(255, 255, 255, 0.12);
+            }
+
+            .skill-col:nth-child(2n),
+            .skill-col:last-child {
                 border-right: none;
             }
 
@@ -1787,7 +1805,8 @@
                 grid-template-columns: 1fr;
             }
 
-            .skill-col {
+            .skill-col,
+            .skill-col:nth-child(3n) {
                 border-right: none;
             }
 
@@ -1965,38 +1984,72 @@
             <div class="skill-col">
                 <div class="skill-col-name" data-i18n="skills.backend">Backend</div>
                 <ul class="skill-list">
-                    <li>Java</li><li>Node.js</li>
-                    <li>REST APIs</li><li>Python</li>
+                    <li><img class="ico" src="assets/icons/openjdk.svg" width="16" height="16" alt="" /><span>Java</span></li>
+                    <li><img class="ico" src="assets/icons/nodedotjs.svg" width="16" height="16" alt="" /><span>Node.js</span></li>
+                    <li><img class="ico" src="assets/icons/python.svg" width="16" height="16" alt="" /><span>Python</span></li>
+                    <li><img class="ico" src="assets/icons/django.svg" width="16" height="16" alt="" /><span>Django</span></li>
+                    <li><img class="ico" src="assets/icons/fastapi.svg" width="16" height="16" alt="" /><span>FastAPI</span></li>
+                    <li><img class="ico" src="assets/icons/streamlit.svg" width="16" height="16" alt="" /><span>Streamlit</span></li>
+                    <li><img class="ico" src="assets/icons/webhook.svg" width="16" height="16" alt="" /><span>REST APIs</span></li>
                 </ul>
             </div>
             <div class="skill-col">
                 <div class="skill-col-name" data-i18n="skills.frontend">Frontend</div>
                 <ul class="skill-list">
-                    <li>JavaScript</li><li>HTML5 / CSS3</li><li>Tailwind CSS</li>
-                    <li>TypeScript</li><li data-i18n="skills.responsive">Design responsivo</li>
+                    <li><img class="ico" src="assets/icons/javascript.svg" width="16" height="16" alt="" /><span>JavaScript</span></li>
+                    <li><img class="ico" src="assets/icons/typescript.svg" width="16" height="16" alt="" /><span>TypeScript</span></li>
+                    <li><img class="ico" src="assets/icons/react.svg" width="16" height="16" alt="" /><span>React</span></li>
+                    <li><img class="ico" src="assets/icons/nextdotjs.svg" width="16" height="16" alt="" /><span>Next.js</span></li>
+                    <li><img class="ico" src="assets/icons/html5.svg" width="16" height="16" alt="" /><span>HTML5</span></li>
+                    <li><img class="ico" src="assets/icons/css3.svg" width="16" height="16" alt="" /><span>CSS3</span></li>
+                    <li><img class="ico" src="assets/icons/tailwindcss.svg" width="16" height="16" alt="" /><span>Tailwind CSS</span></li>
+                    <li><img class="ico" src="assets/icons/monitor-smartphone.svg" width="16" height="16" alt="" /><span data-i18n="skills.responsive">Design responsivo</span></li>
                 </ul>
             </div>
             <div class="skill-col">
-                <div class="skill-col-name" data-i18n="skills.database">Banco de Dados</div>
+                <div class="skill-col-name" data-i18n="skills.database">Dados &amp; ML</div>
                 <ul class="skill-list">
-                    <li>SQL</li><li>MySQL</li><li>PostgreSQL</li>
+                    <li><img class="ico" src="assets/icons/database.svg" width="16" height="16" alt="" /><span>SQL</span></li>
+                    <li><img class="ico" src="assets/icons/mysql.svg" width="16" height="16" alt="" /><span>MySQL</span></li>
+                    <li><img class="ico" src="assets/icons/postgresql.svg" width="16" height="16" alt="" /><span>PostgreSQL</span></li>
+                    <li><img class="ico" src="assets/icons/pandas.svg" width="16" height="16" alt="" /><span>pandas</span></li>
+                    <li><img class="ico" src="assets/icons/scikitlearn.svg" width="16" height="16" alt="" /><span>scikit-learn</span></li>
+                    <li><img class="ico" src="assets/icons/network.svg" width="16" height="16" alt="" /><span>XGBoost</span></li>
                 </ul>
             </div>
             <div class="skill-col">
-                <div class="skill-col-name" data-i18n="skills.tools">Ferramentas</div>
+                <div class="skill-col-name" data-i18n="skills.ai">IA &amp; LLMs</div>
                 <ul class="skill-list">
-                    <li>Git &amp; GitHub</li><li data-i18n="skills.vercel">Vercel (deploy)</li>
-                    <li data-i18n="skills.docker">Docker (básico)</li>
+                    <li><img class="ico" src="assets/icons/openai.svg" width="16" height="16" alt="" /><span>OpenAI API</span></li>
+                    <li><img class="ico" src="assets/icons/claude.svg" width="16" height="16" alt="" /><span>Claude</span></li>
+                    <li><img class="ico" src="assets/icons/openai.svg" width="16" height="16" alt="" /><span>Codex</span></li>
+                    <li><img class="ico" src="assets/icons/meta.svg" width="16" height="16" alt="" /><span>LLaMA</span></li>
+                    <li><img class="ico" src="assets/icons/langchain.svg" width="16" height="16" alt="" /><span>LangChain</span></li>
+                    <li><img class="ico" src="assets/icons/sparkles.svg" width="16" height="16" alt="" /><span data-i18n="skills.prompt">Engenharia de prompt</span></li>
+                    <li><img class="ico" src="assets/icons/gauge.svg" width="16" height="16" alt="" /><span>LLMOps</span></li>
+                    <li><img class="ico" src="assets/icons/bot.svg" width="16" height="16" alt="" /><span data-i18n="skills.multiAgent">Sistemas multiagente</span></li>
+                    <li><img class="ico" src="assets/icons/spline.svg" width="16" height="16" alt="" /><span>Embeddings</span></li>
+                </ul>
+            </div>
+            <div class="skill-col">
+                <div class="skill-col-name" data-i18n="skills.tools">Ferramentas &amp; práticas</div>
+                <ul class="skill-list">
+                    <li><img class="ico" src="assets/icons/git.svg" width="16" height="16" alt="" /><span>Git</span></li>
+                    <li><img class="ico" src="assets/icons/github.svg" width="16" height="16" alt="" /><span>GitHub</span></li>
+                    <li><img class="ico" src="assets/icons/githubactions.svg" width="16" height="16" alt="" /><span>GitHub Actions</span></li>
+                    <li><img class="ico" src="assets/icons/refresh-cw.svg" width="16" height="16" alt="" /><span>CI/CD</span></li>
+                    <li><img class="ico" src="assets/icons/docker.svg" width="16" height="16" alt="" /><span data-i18n="skills.docker">Docker (básico)</span></li>
+                    <li><img class="ico" src="assets/icons/amazonwebservices.svg" width="16" height="16" alt="" /><span>AWS</span></li>
+                    <li><img class="ico" src="assets/icons/vercel.svg" width="16" height="16" alt="" /><span data-i18n="skills.vercel">Vercel (deploy)</span></li>
+                    <li><img class="ico" src="assets/icons/blocks.svg" width="16" height="16" alt="" /><span data-i18n="skills.architecture">Arquitetura de software</span></li>
+                    <li><img class="ico" src="assets/icons/shapes.svg" width="16" height="16" alt="" /><span data-i18n="skills.ood">Design orientado a objetos</span></li>
+                    <li><img class="ico" src="assets/icons/kanban.svg" width="16" height="16" alt="" /><span data-i18n="skills.agile">Ágil / Scrum</span></li>
                 </ul>
             </div>
         </div>
         <div class="skills-radar fade">
             <span class="radar-label" data-i18n="skills.radarLabel">Estudando agora →</span>
             <span class="radar-item">Spring Boot</span>
-            <span class="radar-item">React</span>
-            <span class="radar-item">Next.js</span>
-            <span class="radar-item">CI/CD</span>
-            <span class="radar-item">AWS</span>
         </div>
     </section>
 
@@ -2326,8 +2379,14 @@ Valor: 1500
                 'skills.sub':                 'O que eu uso no dia a dia — e o que estou estudando agora.',
                 'skills.backend':             'Backend',
                 'skills.frontend':            'Frontend',
-                'skills.database':            'Banco de Dados',
-                'skills.tools':               'Ferramentas',
+                'skills.database':            'Dados & ML',
+                'skills.tools':               'Ferramentas & práticas',
+                'skills.ai':                  'IA & LLMs',
+                'skills.prompt':              'Engenharia de prompt',
+                'skills.multiAgent':          'Sistemas multiagente',
+                'skills.architecture':        'Arquitetura de software',
+                'skills.ood':                 'Design orientado a objetos',
+                'skills.agile':               'Ágil / Scrum',
                 'skills.responsive':          'Design responsivo',
                 'skills.vercel':              'Vercel (deploy)',
                 'skills.docker':              'Docker (básico)',
@@ -2408,8 +2467,14 @@ Valor: 1500
                 'skills.sub':                 'What I use day to day — and what I\'m learning right now.',
                 'skills.backend':             'Backend',
                 'skills.frontend':            'Frontend',
-                'skills.database':            'Databases',
-                'skills.tools':               'Tooling',
+                'skills.database':            'Data & ML',
+                'skills.tools':               'Tools & practices',
+                'skills.ai':                  'AI & LLMs',
+                'skills.prompt':              'Prompt engineering',
+                'skills.multiAgent':          'Multi-agent systems',
+                'skills.architecture':        'Software architecture',
+                'skills.ood':                 'Object-oriented design',
+                'skills.agile':               'Agile / Scrum',
                 'skills.responsive':          'Responsive design',
                 'skills.vercel':              'Vercel (deploys)',
                 'skills.docker':              'Docker (basics)',
