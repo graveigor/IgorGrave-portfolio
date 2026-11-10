@@ -967,38 +967,6 @@
             translate: 6px 0;
         }
 
-        /* ── FAIXA "NO RADAR" (SKILLS EM ESTUDO) ── */
-        .skills-radar {
-            border-top: 2px solid rgba(255, 255, 255, 0.12);
-            padding: 1.4rem 3rem;
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 0.8rem 1.4rem;
-        }
-
-        .radar-label {
-            font-size: 0.7rem;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: var(--accent2);
-        }
-
-        .radar-item {
-            font-size: 0.72rem;
-            letter-spacing: 0.1em;
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            padding: 0.3rem 0.8rem;
-            opacity: 0.8;
-            transition: background 0.2s, color 0.2s, opacity 0.2s;
-        }
-
-        .radar-item:hover {
-            background: var(--paper);
-            color: var(--ink);
-            opacity: 1;
-        }
-
         /* ── SEÇÃO PROJETOS ── */
         #projects {
             border-bottom: 2px solid var(--ink);
@@ -1703,10 +1671,6 @@
                 border-right: none;
             }
 
-            .skills-radar {
-                padding: 1.4rem 1.5rem;
-            }
-
             .projects-header {
                 grid-template-columns: 1fr;
             }
@@ -1977,7 +1941,7 @@
             </div>
             <div class="skills-header-right">
                 <h2 class="skills-title reveal-title" data-i18n="skills.title">Stack técnica.</h2>
-                <p class="skills-sub fade" data-i18n="skills.sub">O que eu uso no dia a dia — e o que estou estudando agora.</p>
+                <p class="skills-sub fade" data-i18n="skills.sub">O que eu uso no dia a dia.</p>
             </div>
         </div>
         <div class="skills-grid">
@@ -2046,10 +2010,6 @@
                     <li><img class="ico" src="assets/icons/kanban.svg" width="16" height="16" alt="" /><span data-i18n="skills.agile">Ágil / Scrum</span></li>
                 </ul>
             </div>
-        </div>
-        <div class="skills-radar fade">
-            <span class="radar-label" data-i18n="skills.radarLabel">Estudando agora →</span>
-            <span class="radar-item">Spring Boot</span>
         </div>
     </section>
 
@@ -2376,7 +2336,7 @@ Valor: 1500
                 'about.fact.statusLabel':     'Status',
                 'about.fact.statusValue':     'Disponível ✓',
                 'skills.title':               'Stack técnica.',
-                'skills.sub':                 'O que eu uso no dia a dia — e o que estou estudando agora.',
+                'skills.sub':                 'O que eu uso no dia a dia.',
                 'skills.backend':             'Backend',
                 'skills.frontend':            'Frontend',
                 'skills.database':            'Dados & ML',
@@ -2390,7 +2350,6 @@ Valor: 1500
                 'skills.responsive':          'Design responsivo',
                 'skills.vercel':              'Vercel (deploy)',
                 'skills.docker':              'Docker (básico)',
-                'skills.radarLabel':          'Estudando agora →',
                 'projects.title':             'Projetos.',
                 'projects.sub':               'Não é mockup nem tutorial: é código público com deploy rodando agora.',
                 'projects.clientBadge':       'Cliente real',
@@ -2464,7 +2423,7 @@ Valor: 1500
                 'about.fact.statusLabel':     'Status',
                 'about.fact.statusValue':     'Available ✓',
                 'skills.title':               'Tech stack.',
-                'skills.sub':                 'What I use day to day — and what I\'m learning right now.',
+                'skills.sub':                 'What I use day to day.',
                 'skills.backend':             'Backend',
                 'skills.frontend':            'Frontend',
                 'skills.database':            'Data & ML',
@@ -2478,7 +2437,6 @@ Valor: 1500
                 'skills.responsive':          'Responsive design',
                 'skills.vercel':              'Vercel (deploys)',
                 'skills.docker':              'Docker (basics)',
-                'skills.radarLabel':          'Learning now →',
                 'projects.title':             'Projects.',
                 'projects.sub':               'No mockups, no tutorials: public code with live deploys you can open right now.',
                 'projects.clientBadge':       'Real client',
