@@ -675,6 +675,7 @@ Valor: 1500
 </main>
 
 <footer id="contato" class="close g on-dark">
+  <div class="field-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <h2 class="reveal" data-i18n="contact.title">Vamos construir <em>algo?</em></h2>
   <div class="bot" aria-hidden="true">
     <span class="say" data-i18n="contact.bot">Oi! Bora conversar? 👋</span>
@@ -926,7 +927,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ao rolar, o nome sobe mais devagar e a grade some */
   gsap.to('#name', { yPercent: -28, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
-  gsap.to('.field-grid', { opacity: 0, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
+  gsap.to('#top .field-grid', { opacity: 0, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
 
   /* as linhas da grade se desenham */
   gsap.utils.toArray('.rule').forEach(r => gsap.from(r, { scaleX: 0, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: r, start: 'top 88%' } }));
