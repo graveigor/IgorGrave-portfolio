@@ -731,7 +731,8 @@
         }
 
         /* ── SEÇÃO SOBRE (ABOUT) ── */
-        #about {
+        #about,
+        #experience {
             display: grid;
             grid-template-columns: 240px 1fr;
             border-bottom: 2px solid var(--ink);
@@ -842,6 +843,114 @@
 
         .fact-value.accent {
             color: var(--accent);
+        }
+
+        /* ── SEÇÃO EXPERIÊNCIA ── */
+        .exp-list {
+            list-style: none;
+            border-top: 2px solid var(--ink);
+        }
+
+        .exp-item {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 2rem;
+            padding: 2rem 0;
+            border-bottom: 1.5px solid var(--ink);
+        }
+
+        .exp-date {
+            display: block;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 1.4rem;
+            letter-spacing: 0.05em;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .exp-place,
+        .exp-company {
+            font-size: 0.72rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            opacity: 0.65;
+        }
+
+        .exp-role {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem 0.9rem;
+            font-family: 'Bebas Neue', sans-serif;
+            font-weight: 400;
+            font-size: clamp(1.8rem, 3vw, 2.6rem);
+            line-height: 1;
+        }
+
+        .exp-now {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-family: 'DM Mono', monospace;
+            font-size: 0.68rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            border: 1.5px solid var(--ink);
+            padding: 0.2rem 0.55rem;
+        }
+
+        .exp-now::before {
+            content: '';
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--green);
+        }
+
+        .exp-company {
+            margin-top: 0.5rem;
+        }
+
+        .exp-tasks {
+            list-style: none;
+            margin-top: 1.2rem;
+            font-family: 'Fraunces', serif;
+            font-style: italic;
+            font-size: 1rem;
+            line-height: 1.7;
+            max-width: 62ch;
+        }
+
+        .exp-tasks li {
+            position: relative;
+            padding-left: 1.4rem;
+        }
+
+        .exp-tasks li + li {
+            margin-top: 0.35rem;
+        }
+
+        .exp-tasks li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            font-style: normal;
+            color: var(--accent-ink);
+        }
+
+        .exp-tags {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-top: 1.2rem;
+        }
+
+        .exp-tags li {
+            font-size: 0.7rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            border: 1px solid var(--ink);
+            padding: 0.2rem 0.55rem;
         }
 
         /* ── SEÇÃO SKILLS ── */
@@ -1603,8 +1712,15 @@
                 right: -0.3rem;
             }
 
-            #about {
+            #about,
+            #experience {
                 grid-template-columns: 1fr;
+            }
+
+            .exp-item {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+                padding: 1.6rem 0;
             }
 
             .about-sidebar {
@@ -1743,6 +1859,7 @@
 
         @media (max-width: 600px) {
             .nav-link[href="#about"],
+            .nav-link[href="#experience"],
             .nav-link[href="#skills"] {
                 display: none;
             }
@@ -1812,6 +1929,7 @@
         <a class="nav-logo" href="#hero" aria-label="Igor Grave Teixeira — início">IGT</a>
         <div class="nav-right">
             <a class="nav-link" href="#about"    data-i18n="nav.about">Sobre</a>
+            <a class="nav-link" href="#experience" data-i18n="nav.experience">Experiência</a>
             <a class="nav-link" href="#skills"   data-i18n="nav.skills">Skills</a>
             <a class="nav-link" href="#projects" data-i18n="nav.projects">Projetos</a>
             <a class="nav-link" href="#contact"  data-i18n="nav.contact">Contato</a>
@@ -1934,10 +2052,54 @@
         </div>
     </section>
 
+    <section id="experience" tabindex="-1">
+        <div class="about-sidebar">
+            <div class="section-num">02</div>
+            <div class="section-tag" data-i18n="exp.sideTag">Experiência</div>
+        </div>
+        <div class="about-body">
+            <h2 class="about-title reveal-title" data-i18n="exp.title">Onde eu<br><em>já trabalhei.</em></h2>
+            <ol class="exp-list">
+                <li class="exp-item fade">
+                    <div class="exp-meta">
+                        <span class="exp-date" data-i18n="exp.chili.date">Dez 2026 — atual</span>
+                        <span class="exp-place" data-i18n="exp.chili.place">Remoto · São Paulo</span>
+                    </div>
+                    <div class="exp-main">
+                        <h3 class="exp-role"><span data-i18n="exp.chili.role">Estagiário de Automação</span> <span class="exp-now" data-i18n="exp.now">Atual</span></h3>
+                        <p class="exp-company">Chili</p>
+                        <ul class="exp-tasks">
+                            <li data-i18n="exp.chili.t1">Altero e mantenho automações no n8n.</li>
+                            <li data-i18n="exp.chili.t2">Otimizo e melhoro continuamente os workflows.</li>
+                            <li data-i18n="exp.chili.t3">Faço ajustes e alterações no banco de dados do Supabase.</li>
+                        </ul>
+                        <ul class="exp-tags"><li>n8n</li><li>Supabase</li><li>GitHub</li></ul>
+                    </div>
+                </li>
+                <li class="exp-item fade">
+                    <div class="exp-meta">
+                        <span class="exp-date" data-i18n="exp.onco.date">Ago 2025 — Nov 2026</span>
+                        <span class="exp-place" data-i18n="exp.onco.place">Híbrido · São Paulo</span>
+                    </div>
+                    <div class="exp-main">
+                        <h3 class="exp-role"><span data-i18n="exp.onco.role">Assistente Administrativo Comercial</span></h3>
+                        <p class="exp-company">Oncoprod · GrupoSC</p>
+                        <ul class="exp-tasks">
+                            <li data-i18n="exp.onco.t1">Dei suporte aos processos operacionais no SAP.</li>
+                            <li data-i18n="exp.onco.t2">Cadastrei e atualizei clientes e informações comerciais, garantindo consistência e rastreabilidade.</li>
+                            <li data-i18n="exp.onco.t3">Melhorei a visibilidade e a organização de pedidos e informações para a equipe.</li>
+                        </ul>
+                        <ul class="exp-tags"><li>SAP</li></ul>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
     <section id="skills" tabindex="-1">
         <div class="skills-header">
             <div class="skills-header-left">
-                <div class="section-num">02</div>
+                <div class="section-num">03</div>
             </div>
             <div class="skills-header-right">
                 <h2 class="skills-title reveal-title" data-i18n="skills.title">Stack técnica.</h2>
@@ -2016,7 +2178,7 @@
     <section id="projects" tabindex="-1">
         <div class="projects-header">
             <div class="projects-header-left">
-                <div class="section-num">03</div>
+                <div class="section-num">04</div>
             </div>
             <div class="projects-header-right">
                 <h2 class="projects-title reveal-title" data-i18n="projects.title">Projetos.</h2>
@@ -2335,6 +2497,22 @@ Valor: 1500
                 'about.fact.liveLabel':       'Projetos no ar',
                 'about.fact.statusLabel':     'Status',
                 'about.fact.statusValue':     'Disponível ✓',
+                'nav.experience':             'Experiência',
+                'exp.sideTag':                'Experiência',
+                'exp.title':                  'Onde eu<br><em>já trabalhei.</em>',
+                'exp.now':                    'Atual',
+                'exp.chili.date': 'Dez 2026 — atual',
+                'exp.chili.place': 'Remoto · São Paulo',
+                'exp.chili.role': 'Estagiário de Automação',
+                'exp.chili.t1': 'Altero e mantenho automações no n8n.',
+                'exp.chili.t2': 'Otimizo e melhoro continuamente os workflows.',
+                'exp.chili.t3': 'Faço ajustes e alterações no banco de dados do Supabase.',
+                'exp.onco.date': 'Ago 2025 — Nov 2026',
+                'exp.onco.place': 'Híbrido · São Paulo',
+                'exp.onco.role': 'Assistente Administrativo Comercial',
+                'exp.onco.t1': 'Dei suporte aos processos operacionais no SAP.',
+                'exp.onco.t2': 'Cadastrei e atualizei clientes e informações comerciais, garantindo consistência e rastreabilidade.',
+                'exp.onco.t3': 'Melhorei a visibilidade e a organização de pedidos e informações para a equipe.',
                 'skills.title':               'Stack técnica.',
                 'skills.sub':                 'O que eu uso no dia a dia.',
                 'skills.backend':             'Backend',
@@ -2422,6 +2600,22 @@ Valor: 1500
                 'about.fact.liveLabel':       'Live projects',
                 'about.fact.statusLabel':     'Status',
                 'about.fact.statusValue':     'Available ✓',
+                'nav.experience':             'Experience',
+                'exp.sideTag':                'Experience',
+                'exp.title':                  'Where I’ve<br><em>worked.</em>',
+                'exp.now':                    'Current',
+                'exp.chili.date': 'Dec 2026 — present',
+                'exp.chili.place': 'Remote · São Paulo',
+                'exp.chili.role': 'Automation Intern',
+                'exp.chili.t1': 'I change and maintain automations in n8n.',
+                'exp.chili.t2': 'I optimize and continuously improve workflows.',
+                'exp.chili.t3': 'I make adjustments and changes to the Supabase database.',
+                'exp.onco.date': 'Aug 2025 — Nov 2026',
+                'exp.onco.place': 'Hybrid · São Paulo',
+                'exp.onco.role': 'Commercial Administrative Assistant',
+                'exp.onco.t1': 'Supported operational processes in SAP.',
+                'exp.onco.t2': 'Registered and updated customers and commercial data, keeping it consistent and traceable.',
+                'exp.onco.t3': 'Improved the visibility and organization of orders and information for the team.',
                 'skills.title':               'Tech stack.',
                 'skills.sub':                 'What I use day to day.',
                 'skills.backend':             'Backend',
