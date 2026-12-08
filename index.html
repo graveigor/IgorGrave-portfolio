@@ -928,9 +928,8 @@ document.addEventListener('DOMContentLoaded', () => {
     .from('#name .ch', { yPercent: 110, duration: 1.2, stagger: .028 })
     .from('.hero-in', { opacity: 0, y: 18, duration: 1, stagger: .08 }, .35);
 
-  /* ao rolar, o nome sobe mais devagar e a grade some */
+  /* ao rolar, o nome sobe mais devagar */
   gsap.to('#name', { yPercent: -28, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
-  gsap.to('#top .field-grid', { opacity: 0, ease: 'none', scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true } });
 
   /* as linhas da grade se desenham */
   gsap.utils.toArray('.rule').forEach(r => gsap.from(r, { scaleX: 0, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: r, start: 'top 88%' } }));
