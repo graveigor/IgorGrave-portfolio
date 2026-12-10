@@ -152,6 +152,8 @@
   .job .when b::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
   .job h3 { font-size: 1.4rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; }
   .job .co { color: var(--blue-ink); font-weight: 600; }
+  .job .co a { color: inherit; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color .25s; }
+  .job .co a:hover, .job .co a:focus-visible { text-decoration-color: currentColor; }
   .job .place { color: var(--muted); font-size: .9rem; margin-top: .15rem; }
   .job ul { list-style: none; margin-top: .8rem; color: #353943; }
   .job li { padding-left: 1.2rem; position: relative; }
@@ -404,7 +406,7 @@
         <article class="job reveal">
           <div class="when"><span class="logo pos"><img src="assets/logos/positivo.png" width="300" height="47" alt="" /></span><span data-i18n="exp.pos.date">Dez 2026 — atual</span><br><b data-i18n="exp.now">Atual</b></div>
           <div>
-            <h3><span data-i18n="exp.pos.role">Técnico de Suporte Jr</span> <span class="co">· Positivo S+</span></h3>
+            <h3><span data-i18n="exp.pos.role">Técnico de Suporte Jr</span> <span class="co">· <a href="https://www.positivosmais.com/" target="_blank" rel="noopener">Positivo S+</a></span></h3>
             <p class="place">São Paulo</p>
             <ul>
               <li data-i18n="exp.pos.t1">Atendo e dou suporte técnico aos usuários.</li>
@@ -417,7 +419,7 @@
         <article class="job reveal">
           <div class="when"><span class="logo"><img src="assets/logos/chili.png" width="222" height="98" alt="" /></span><span data-i18n="exp.chili.date">Dez 2026 · 1 mês</span></div>
           <div>
-            <h3><span data-i18n="exp.chili.role">Estagiário de Automação</span> <span class="co">· Chili</span></h3>
+            <h3><span data-i18n="exp.chili.role">Estagiário de Automação</span> <span class="co">· <a href="https://www.chili.com.br/" target="_blank" rel="noopener">Chili</a></span></h3>
             <p class="place" data-i18n="exp.chili.place">Remoto · São Paulo</p>
             <ul>
               <li data-i18n="exp.chili.t1">Alterei e mantive automações no n8n.</li>
@@ -430,7 +432,7 @@
         <article class="job reveal">
           <div class="when"><span class="logos"><span class="logo"><img src="assets/logos/oncoprod.png" width="192" height="192" alt="" /></span><span class="logo"><img src="assets/logos/gruposc.png" width="192" height="192" alt="" /></span></span><span data-i18n="exp.onco.date">Ago 2025 — Nov 2026</span></div>
           <div>
-            <h3><span data-i18n="exp.onco.role">Assistente Administrativo Comercial</span> <span class="co">· Oncoprod · GrupoSC</span></h3>
+            <h3><span data-i18n="exp.onco.role">Assistente Administrativo Comercial</span> <span class="co">· <a href="https://oncoprod.com/" target="_blank" rel="noopener">Oncoprod</a> · <a href="https://gruposc.com.br/" target="_blank" rel="noopener">GrupoSC</a></span></h3>
             <p class="place" data-i18n="exp.onco.place">Híbrido · São Paulo</p>
             <ul>
               <li data-i18n="exp.onco.t1">Dei suporte aos processos operacionais no SAP.</li>
