@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Igor Grave Teixeira — Desenvolvedor Fullstack &amp; Backend · São Paulo</title>
-<meta name="description" content="Desenvolvedor fullstack e backend em São Paulo, estudante de Engenharia de Software na FIAP. Sites de clientes reais em produção, estágio em automação na Chili." />
+<meta name="description" content="Desenvolvedor fullstack e backend em São Paulo, estudante de Engenharia de Software na FIAP. Sites de clientes reais em produção, técnico de suporte na Positivo S+." />
 <meta name="author" content="Igor Grave Teixeira" />
 <link rel="canonical" href="https://igor-grave-portfolio.vercel.app/" />
 <meta name="theme-color" content="#1238ff" />
@@ -142,6 +142,7 @@
   .job { display: grid; grid-template-columns: 3fr 6fr; column-gap: 1.5rem; padding: 1.6rem 0; border-top: 1px solid var(--line); }
   .job:first-child { border-top: 0; padding-top: 0; }
   .job .logo { position: relative; display: grid; place-items: center; width: 84px; height: 48px; margin-bottom: .9rem; border-radius: 10px; background: var(--ink); color: #fff; font: 800 .85rem/1 'Archivo', sans-serif; font-stretch: 112%; letter-spacing: .02em; overflow: hidden; }
+  .job .logo.pos { text-align: center; line-height: 1.1; }
   .job .logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: .55rem .7rem; background: inherit; }
   .job .logos { display: flex; gap: .5rem; margin-bottom: .9rem; }
   .job .logos .logo { width: 52px; height: 52px; margin: 0; border-radius: 12px; background: #fff; border: 1px solid var(--line); }
@@ -356,7 +357,7 @@
 <section class="field" id="top" aria-labelledby="name">
   <div class="field-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="g hero-top">
-    <span class="chip hero-in"><i></i><span data-i18n="hero.status">Estagiando em automação na Chili · aberto a oportunidades</span></span>
+    <span class="chip hero-in"><i></i><span data-i18n="hero.status">Técnico de Suporte Jr na Positivo S+ · aberto a freelas</span></span>
     <span class="clock hero-in"><span data-i18n="hero.clock">São Paulo agora</span> · <span id="clock">--:--</span></span>
   </div>
   <div class="g name">
@@ -380,7 +381,7 @@
       <span class="rule" aria-hidden="true"></span>
       <h2 class="lab" data-i18n="about.lab">Sobre</h2>
       <div class="body">
-        <p class="statement" id="statement" data-i18n="about.statement">Ainda estudante, já com <em>sites de clientes reais em produção</em>, apps fullstack e um estágio em automação.</p>
+        <p class="statement" id="statement" data-i18n="about.statement">Ainda estudante, já com <em>sites de clientes reais em produção</em>, apps fullstack e experiência em automação e suporte técnico.</p>
         <div class="about-cols reveal">
           <p data-i18n="about.p1">Sou Igor Grave Teixeira, estudante de Engenharia de Software na FIAP e desenvolvedor em São Paulo. Gosto de entender o problema antes de escrever código: modelar bem os dados, separar responsabilidades e testar o que importa.</p>
           <p data-i18n="about.p2">Os projetos daqui rodam de verdade: é só abrir e testar. Nos de clientes o código é privado, mas o resultado está em produção.</p>
@@ -401,14 +402,27 @@
       <h2 class="lab" data-i18n="exp.lab">Experiência</h2>
       <div class="body">
         <article class="job reveal">
-          <div class="when"><span class="logo"><img src="assets/logos/chili.png" width="222" height="98" alt="" /></span><span data-i18n="exp.chili.date">Dez 2026 — atual</span><br><b data-i18n="exp.now">Atual</b></div>
+          <div class="when"><span class="logo pos">Positivo<br>S+</span><span data-i18n="exp.pos.date">Dez 2026 — atual</span><br><b data-i18n="exp.now">Atual</b></div>
+          <div>
+            <h3><span data-i18n="exp.pos.role">Técnico de Suporte Jr</span> <span class="co">· Positivo S+</span></h3>
+            <p class="place">São Paulo</p>
+            <ul>
+              <li data-i18n="exp.pos.t1">Atendo e dou suporte técnico aos usuários.</li>
+              <li data-i18n="exp.pos.t2">Diagnostico e resolvo problemas de hardware e software.</li>
+              <li data-i18n="exp.pos.t3">Abro, acompanho e registro chamados até a solução.</li>
+            </ul>
+            <div class="tags"><span>Windows</span><span>Hardware</span><span>Help Desk</span></div>
+          </div>
+        </article>
+        <article class="job reveal">
+          <div class="when"><span class="logo"><img src="assets/logos/chili.png" width="222" height="98" alt="" /></span><span data-i18n="exp.chili.date">Dez 2026 · 1 mês</span></div>
           <div>
             <h3><span data-i18n="exp.chili.role">Estagiário de Automação</span> <span class="co">· Chili</span></h3>
             <p class="place" data-i18n="exp.chili.place">Remoto · São Paulo</p>
             <ul>
-              <li data-i18n="exp.chili.t1">Altero e mantenho automações no n8n.</li>
-              <li data-i18n="exp.chili.t2">Otimizo e melhoro continuamente os workflows.</li>
-              <li data-i18n="exp.chili.t3">Faço ajustes e alterações no banco de dados do Supabase.</li>
+              <li data-i18n="exp.chili.t1">Alterei e mantive automações no n8n.</li>
+              <li data-i18n="exp.chili.t2">Otimizei e melhorei os workflows.</li>
+              <li data-i18n="exp.chili.t3">Fiz ajustes e alterações no banco de dados do Supabase.</li>
             </ul>
             <div class="tags"><span>n8n</span><span>Supabase</span><span>GitHub</span></div>
           </div>
@@ -702,7 +716,7 @@ Valor: 1500
       <rect class="arm-wave" x="182" y="130" width="24" height="60" rx="12" fill="#c9cfdb"/>
     </svg>
   </div>
-  <p class="sub reveal" data-i18n="contact.sub">Busco estágio ou vaga júnior em fullstack, backend ou IA, e também pego projetos freelance. Tem uma ideia ou uma vaga? Me chama e a gente conversa.</p>
+  <p class="sub reveal" data-i18n="contact.sub">Sigo evoluindo como dev fullstack e backend e pego projetos freelance. Tem uma ideia ou uma oportunidade? Me chama e a gente conversa.</p>
   <div class="act reveal">
     <button class="pill solid copy-mail magnetic" type="button"><span>igorgraveteixeira@gmail.com</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
     <a class="pill magnetic" href="https://www.linkedin.com/in/igorgrave/" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
@@ -724,22 +738,26 @@ Valor: 1500
 const EN = {
   'a11y.skip': 'Skip to content', 'a11y.sections': 'Sections',
   'nav.about': 'About', 'nav.exp': 'Experience', 'nav.work': 'Work', 'nav.contact': 'Contact',
-  'hero.status': 'Automation intern at Chili · open to opportunities',
+  'hero.status': 'Junior Support Technician at Positivo S+ · open to freelance',
   'hero.clock': 'São Paulo now',
   'hero.role': 'Fullstack &amp; Backend Developer.<br>Software Engineering student.',
   'hero.bio': 'I build complete websites and systems, from database to deploy, and ship them. Software Engineering at FIAP, with real client websites in production.',
   'hero.cta': 'See my work', 'hero.cta2': 'Copy e-mail',
   'band.auto': 'Automation', 'band.live': 'Live projects',
   'about.lab': 'About',
-  'about.statement': 'Still a student, already shipping <em>real client websites in production</em>, fullstack apps and an automation internship.',
+  'about.statement': 'Still a student, already shipping <em>real client websites in production</em>, fullstack apps and experience in automation and tech support.',
   'about.p1': 'I’m Igor Grave Teixeira, a Software Engineering student at FIAP and a developer in São Paulo. I like to understand the problem before writing code: model the data well, separate responsibilities and test what matters.',
   'about.p2': 'The projects here are live: just open them and try. Client work keeps its code private, but the result is in production.',
   'about.f1': 'University', 'about.f2': 'Graduating', 'about.f3': 'Live projects', 'about.f4': 'Certificates',
   'exp.lab': 'Experience', 'exp.now': 'Current',
-  'exp.chili.date': 'Dec 2026 — present', 'exp.chili.role': 'Automation Intern', 'exp.chili.place': 'Remote · São Paulo',
-  'exp.chili.t1': 'I change and maintain automations in n8n.',
-  'exp.chili.t2': 'I optimize and continuously improve workflows.',
-  'exp.chili.t3': 'I make adjustments and changes to the Supabase database.',
+  'exp.chili.date': 'Dec 2026 · 1 month', 'exp.chili.role': 'Automation Intern', 'exp.chili.place': 'Remote · São Paulo',
+  'exp.chili.t1': 'Changed and maintained automations in n8n.',
+  'exp.chili.t2': 'Optimized and improved workflows.',
+  'exp.chili.t3': 'Made adjustments and changes to the Supabase database.',
+  'exp.pos.date': 'Dec 2026 — present', 'exp.pos.role': 'Junior Support Technician',
+  'exp.pos.t1': 'I assist users and provide technical support.',
+  'exp.pos.t2': 'I diagnose and fix hardware and software issues.',
+  'exp.pos.t3': 'I open, follow up and log tickets through to resolution.',
   'exp.onco.date': 'Aug 2025 — Nov 2026', 'exp.onco.role': 'Commercial Administrative Assistant', 'exp.onco.place': 'Hybrid · São Paulo',
   'exp.onco.t1': 'Supported operational processes in SAP.',
   'exp.onco.t2': 'Registered and updated customers and commercial data, keeping it consistent and traceable.',
@@ -780,7 +798,7 @@ const EN = {
   'cert.jdbc': 'Java and JDBC: working with a database', 'cert.javaoo': 'Java: applying Object-Oriented Programming', 'cert.js': 'JavaScript: using types, variables and functions',
   'cert.eng': '50 hours of English lessons with certified Preply tutors', 'cert.view': 'View credential', 'cert.li': 'View on LinkedIn', 'cert.more': 'See all 43', 'cert.less': 'Show less',
   'contact.title': 'Let’s build <em>something?</em>',
-  'contact.bot': 'Hi! Want to talk? 👋', 'contact.sub': 'Looking for an internship or junior role in fullstack, backend or AI, and open to freelance projects. Got an idea or an opening? Reach out and let’s talk.',
+  'contact.bot': 'Hi! Want to talk? 👋', 'contact.sub': 'I keep growing as a fullstack and backend developer and take on freelance projects. Got an idea or an opportunity? Reach out and let’s talk.',
   'footer.top': 'Back to top ↑',
   'toast.copied': 'E-mail copied ✓', 'toast.fail': 'Couldn’t copy. Here it is: igorgraveteixeira@gmail.com'
 };
